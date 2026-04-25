@@ -1,0 +1,25 @@
+.InfoEditorAddContainer {
+	width: 100%;
+	height: 65px;
+
+	background: none;
+
+	border-radius: 13px;
+	border: 2px dashed #2c394e;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 10px;
+
+	h2 {
+		color: #2c394e;
+		font-family: Roboto;
+		font-size: 24px;
+		font-weight: 400;
+	}
+
+	img {
+		color:#2c394e;
+	}
+}

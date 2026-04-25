@@ -1,0 +1,25 @@
+#Редакторы кода
+.vscode/
+*/.vscode/
+
+#Кэш питона
+__pycache__/
+*.py[cod]
+*/__pycache__/
+
+
+#Локальные переменные окружения
+.venv/
+venv/
+*/.venv/
+*/venv/
+
+#Логи
+*.log
+*.err
+bot/log
+server/log
+
+#Локальные переменные окружения
+.env
+

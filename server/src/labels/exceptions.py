@@ -1,0 +1,2 @@
+class LabelNotFound(Exception):
+	pass

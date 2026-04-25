@@ -1,0 +1,24 @@
+.Footer {
+	width: 100%;
+
+	bottom: 0;
+	left: 0;
+
+	margin: 30px 0;
+
+	button {
+		width: 100%;
+		border-radius: 22px;
+		border: none;
+		background: #4fa6c1;
+
+		h2 {
+			color: #fff;
+			font-family: Roboto;
+			font-size: 27.429px;
+			font-style: normal;
+			font-weight: 600;
+			line-height: normal;
+		}
+	}
+}

@@ -1,0 +1,12 @@
+// --- Шрифты ---
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+$background-color: #101621;
+
+body {
+	width: 100vw;
+	height: 100vh;
+	padding: 0 30px 0 30px;
+
+	background: $background-color;
+}
